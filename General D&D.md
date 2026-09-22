@@ -16,7 +16,7 @@ https://www.pinterest.com/?boardId=991143899183063848 - battlemaps
 	- https://5e14.ttg.club/backgrounds
 - Заклинания:
 	- https://5e14.ttg.club/spells
-
+ 
 ## Генераторы
 - Азгар/Генератор карт:
 	- https://azgaar.github.io/Fantasy-Map-Generator/
