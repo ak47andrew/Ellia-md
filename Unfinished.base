@@ -4,6 +4,9 @@ views:
     filters:
       and:
         - file.tags.contains("unfinished")
+    groupBy:
+      property: file.size
+      direction: ASC
     order:
       - file.name
       - file.folder
@@ -11,6 +14,8 @@ views:
       - file.backlinks
       - file.links
     sort:
+      - property: file.size
+        direction: ASC
       - property: file.ctime
         direction: DESC
     columnSize:
